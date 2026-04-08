@@ -1,2 +1,2 @@
 # dbthandson
-Treinamento de de DBT
+Treinamento de DBT
